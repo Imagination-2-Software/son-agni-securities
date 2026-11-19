@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --color-primary-red: #D71920;
+    --color-deep-red: #9F1018;
+
+    /* Dark Mode Defaults */
+    --color-bg-main: #08090B;
+    --color-bg-surface: #111317;
+    --color-bg-subtle: #191C22;
+    --color-text-main: #F4F4F2;
+    --color-text-muted: #A1A1AA;
+    --color-border-main: #292B31;
+    --radar-opacity: 0.12;
+  }
+
+  html.light {
+    --color-bg-main: #F4F4F2;
+    --color-bg-surface: #FAF9F5;
+    --color-bg-subtle: #ECECE8;
+    --color-text-main: #18191B;
+    --color-text-muted: #55575E;
+    --color-border-main: #DCDCD6;
+    --radar-opacity: 0.05;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--color-bg-main);
+    color: var(--color-text-main);
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: var(--color-bg-main);
+    color: var(--color-text-main);
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  /* Eye-pleasing warm off-white overrides for light theme (Hero section remains dark) */
+  html.light :where(.bg-white):not(.dark, .dark *) {
+    background-color: #FAF9F5 !important;
+  }
+
+  ::selection {
+    background-color: #D71920;
+    color: #ffffff;
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-heading {
+    font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  .font-display, .font-condensed {
+    font-family: 'Bebas Neue', 'Oswald', system-ui, -apple-system, sans-serif !important;
+    letter-spacing: 0.02em;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg-main);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border-main);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D71920;
+}
+
+/* Radar & Tactical Utilities */
+.radar-grid {
+  background-image: 
+    radial-gradient(circle at center, rgba(215, 25, 32, var(--radar-opacity)) 0%, transparent 65%),
+    linear-gradient(to right, rgba(215, 25, 32, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(215, 25, 32, 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 40px 40px, 40px 40px;
+}
+
+.tactical-dots {
+  background-image: radial-gradient(rgba(215, 25, 32, 0.2) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.glow-red {
+  box-shadow: 0 0 30px -5px rgba(215, 25, 32, 0.35);
+}
+
+.glow-red-lg {
+  box-shadow: 0 0 50px -10px rgba(215, 25, 32, 0.45);
+}
+
+.glow-subtle {
+  box-shadow: 0 0 20px -2px rgba(215, 25, 32, 0.15);
+}
+
+/* Infinite Marquee Ticker (Right to Left, Smooth, Pauses on Hover) */
+@keyframes marquee-left {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.marquee-ticker {
+  display: flex;
+  width: max-content;
+  animation: marquee-left 32s linear infinite;
+  will-change: transform;
+}
+
+.marquee-ticker:hover,
+.marquee-ticker:active {
+  animation-play-state: paused !important;
+}

@@ -1,0 +1,69 @@
+import { LocationItem } from '../types';
+
+export const LOCATIONS_DATA: LocationItem[] = [
+  {
+    id: "varanasi-hq",
+    city: "Varanasi",
+    state: "Uttar Pradesh",
+    type: "Headquarters",
+    status: "Active Command",
+    address: "Registered Corporate Location, Varanasi, UP, PIN 221002, India",
+    phone: "+91 542 222 0000",
+    email: "varanasi@sonagnisecurity.com",
+    isHeadquarters: true,
+    lat: 25.3176,
+    lng: 82.9739
+  },
+  {
+    id: "prayagraj-hub",
+    city: "Prayagraj (Allahabad)",
+    state: "Uttar Pradesh",
+    type: "Operational Hub",
+    status: "Available On-Demand",
+    address: "Purvanchal Industrial Corridor Liaison, Prayagraj, UP, India",
+    phone: "+91 542 222 0000",
+    email: "prayagraj@sonagnisecurity.com",
+    isHeadquarters: false,
+    lat: 25.4358,
+    lng: 81.8463
+  },
+  {
+    id: "lucknow-liaison",
+    city: "Lucknow",
+    state: "Uttar Pradesh",
+    type: "Operational Hub",
+    status: "Available On-Demand",
+    address: "Central UP Operations Support, Lucknow, UP, India",
+    phone: "+91 542 222 0000",
+    email: "lucknow@sonagnisecurity.com",
+    isHeadquarters: false,
+    lat: 26.8467,
+    lng: 80.9462
+  },
+  {
+    id: "kanpur-corridor",
+    city: "Kanpur",
+    state: "Uttar Pradesh",
+    type: "Upcoming Regional Presence",
+    status: "Expansion Track",
+    address: "Industrial & Manufacturing Hub Liaison, Kanpur, UP, India",
+    phone: "+91 542 222 0000",
+    email: "kanpur@sonagnisecurity.com",
+    isHeadquarters: false,
+    lat: 26.4499,
+    lng: 80.3319
+  },
+  {
+    id: "gorakhpur-hub",
+    city: "Gorakhpur",
+    state: "Uttar Pradesh",
+    type: "Upcoming Regional Presence",
+    status: "Expansion Track",
+    address: "Eastern UP & Terai Belt Coordination, Gorakhpur, UP, India",
+    phone: "+91 542 222 0000",
+    email: "gorakhpur@sonagnisecurity.com",
+    isHeadquarters: false,
+    lat: 26.7606,
+    lng: 83.3732
+  }
+];
