@@ -7,9 +7,9 @@ export const LOCATIONS_DATA: LocationItem[] = [
     state: "Uttar Pradesh",
     type: "Headquarters",
     status: "Active Command",
-    address: "Registered Corporate Location, Varanasi, UP, PIN 221002, India",
+    address: "N 8/180-11-8, Rajendra Vihar Colony, Vns 187 Varanasi, Varanasi, UP - 221001, India",
     phone: "+91 542 222 0000",
-    email: "varanasi@sonagnisecurity.com",
+    email: "sonagnisspvt.ltd2025@gmail.com",
     isHeadquarters: true,
     lat: 25.3176,
     lng: 82.9739
@@ -22,7 +22,7 @@ export const LOCATIONS_DATA: LocationItem[] = [
     status: "Available On-Demand",
     address: "Purvanchal Industrial Corridor Liaison, Prayagraj, UP, India",
     phone: "+91 542 222 0000",
-    email: "prayagraj@sonagnisecurity.com",
+    email: "sonagnisspvt.ltd2025@gmail.com",
     isHeadquarters: false,
     lat: 25.4358,
     lng: 81.8463
@@ -35,7 +35,7 @@ export const LOCATIONS_DATA: LocationItem[] = [
     status: "Available On-Demand",
     address: "Central UP Operations Support, Lucknow, UP, India",
     phone: "+91 542 222 0000",
-    email: "lucknow@sonagnisecurity.com",
+    email: "sonagnisspvt.ltd2025@gmail.com",
     isHeadquarters: false,
     lat: 26.8467,
     lng: 80.9462
@@ -48,7 +48,7 @@ export const LOCATIONS_DATA: LocationItem[] = [
     status: "Expansion Track",
     address: "Industrial & Manufacturing Hub Liaison, Kanpur, UP, India",
     phone: "+91 542 222 0000",
-    email: "kanpur@sonagnisecurity.com",
+    email: "sonagnisspvt.ltd2025@gmail.com",
     isHeadquarters: false,
     lat: 26.4499,
     lng: 80.3319
@@ -61,7 +61,7 @@ export const LOCATIONS_DATA: LocationItem[] = [
     status: "Expansion Track",
     address: "Eastern UP & Terai Belt Coordination, Gorakhpur, UP, India",
     phone: "+91 542 222 0000",
-    email: "gorakhpur@sonagnisecurity.com",
+    email: "sonagnisspvt.ltd2025@gmail.com",
     isHeadquarters: false,
     lat: 26.7606,
     lng: 83.3732

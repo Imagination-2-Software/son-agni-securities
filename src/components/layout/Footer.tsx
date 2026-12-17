@@ -74,9 +74,9 @@ export const Footer: React.FC = () => {
                 </p>
 
                 <div className="pt-2 space-y-1.5 text-xs font-mono dark:text-zinc-300 text-zinc-700">
-                  <div className="flex items-center gap-2">
-                    <MapPin className="w-3.5 h-3.5 text-[#D71920]" />
-                    <span>{COMPANY_INFO.headquarters.city}, {COMPANY_INFO.headquarters.state}</span>
+                  <div className="flex items-start gap-2">
+                    <MapPin className="w-3.5 h-3.5 text-[#D71920] shrink-0 mt-0.5" />
+                    <span>{COMPANY_INFO.headquarters.shortAddress}</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <Phone className="w-3.5 h-3.5 text-[#D71920]" />
@@ -89,6 +89,10 @@ export const Footer: React.FC = () => {
                     <a href={`mailto:${COMPANY_INFO.contact.email}`} className="hover:text-[#D71920]">
                       {COMPANY_INFO.contact.email}
                     </a>
+                  </div>
+                  <div className="pt-1 text-[10px] dark:text-zinc-400 text-zinc-600 space-y-0.5">
+                    <div>CIN: {COMPANY_INFO.legal.cin}</div>
+                    <div>GSTIN: {COMPANY_INFO.legal.gstin}</div>
                   </div>
                 </div>
               </div>
@@ -200,8 +204,10 @@ export const Footer: React.FC = () => {
                 </>
               ) : (
                 <>
-                  <p><strong>1. PSARA Regulation:</strong> Deployments are governed by licenses issued under the Private Security Agencies (Regulation) Act, 2005.</p>
-                  <p><strong>2. Labour Standards:</strong> Quotations incorporate statutory EPF, ESIC, and state minimum wage mandates.</p>
+                  <p><strong>1. Corporate Incorporation:</strong> {COMPANY_INFO.name} is incorporated under the {COMPANY_INFO.legal.incorporationAct} on {COMPANY_INFO.legal.incorporationDate} (CIN: {COMPANY_INFO.legal.cin} | PAN: {COMPANY_INFO.legal.pan} | TAN: {COMPANY_INFO.legal.tan}).</p>
+                  <p><strong>2. GST Registration:</strong> Registered Regular Taxpayer under Uttar Pradesh GST Act, 2017 (GSTIN: {COMPANY_INFO.legal.gstin}, Jurisdiction: {COMPANY_INFO.legal.gstJurisdiction}, Valid from {COMPANY_INFO.legal.gstValidityFrom}).</p>
+                  <p><strong>3. Registered Office:</strong> {COMPANY_INFO.headquarters.address}</p>
+                  <p><strong>4. PSARA & Labour Standards:</strong> Deployments are governed by licenses under the Private Security Agencies (Regulation) Act, 2005 and incorporate statutory EPF, ESIC, and state minimum wage mandates.</p>
                 </>
               )}
             </div>

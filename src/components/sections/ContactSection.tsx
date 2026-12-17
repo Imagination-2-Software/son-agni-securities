@@ -98,10 +98,10 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                   </div>
                   <div>
                     <div className="text-[10px] font-mono uppercase text-zinc-400 font-bold">
-                      HEADQUARTERS
+                      REGISTERED HEADQUARTERS
                     </div>
-                    <div className="font-heading font-bold text-sm dark:text-white text-zinc-900 mt-0.5">
-                      {COMPANY_INFO.headquarters.city}, {COMPANY_INFO.headquarters.state}, India
+                    <div className="font-heading font-bold text-sm dark:text-white text-zinc-900 mt-0.5 leading-snug">
+                      {COMPANY_INFO.headquarters.address}
                     </div>
                   </div>
                 </div>

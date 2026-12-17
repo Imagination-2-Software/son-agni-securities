@@ -2,6 +2,7 @@ import React from 'react';
 import { HeroSection } from '../components/sections/HeroSection';
 import { TrustSection } from '../components/sections/TrustSection';
 import { AboutSection } from '../components/sections/AboutSection';
+import { CertificationsSection } from '../components/sections/CertificationsSection';
 import { ServicesSection } from '../components/sections/ServicesSection';
 import { IndustriesSection } from '../components/sections/IndustriesSection';
 import { WhySonAgniSection } from '../components/sections/WhySonAgniSection';
@@ -56,7 +57,10 @@ export const HomePage: React.FC<HomePageProps> = ({
         onRequestAssessment={() => onOpenQuoteModalWithContext('Site Security Assessment')}
       />
 
-      {/* 4. Services (3-Card Carousel Slider with View All Button) */}
+      {/* 4. Our Certifications */}
+      <CertificationsSection />
+
+      {/* 5. Services (3-Card Carousel Slider with View All Button) */}
       <ServicesSection
         onSelectServiceForQuote={(serviceTitle) => onOpenQuoteModalWithContext(serviceTitle)}
       />

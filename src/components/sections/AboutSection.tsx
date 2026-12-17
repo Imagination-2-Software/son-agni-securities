@@ -36,7 +36,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
 
             {/* Short Introduction */}
             <p className="mt-4 text-sm sm:text-base dark:text-zinc-300 text-zinc-700 leading-relaxed">
-              SON AGNI SECURITY SERVICES PVT. LTD. is a private security firm based in Varanasi, Uttar Pradesh. Rooted in the Sanskrit principle of <strong className="text-[#D71920]">Agni</strong>—the flame of unwavering alertness—we deploy vetted personnel backed by active day and night field supervision.
+              {COMPANY_INFO.name} is an incorporated private security firm based in Varanasi, Uttar Pradesh (CIN: {COMPANY_INFO.legal.cin}). Rooted in the Sanskrit principle of <strong className="text-[#D71920]">Agni</strong>—the flame of unwavering alertness—we deploy vetted personnel backed by active day and night field supervision.
             </p>
 
             {/* Mission & Vision Bento Cards */}

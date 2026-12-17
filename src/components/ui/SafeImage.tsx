@@ -26,10 +26,13 @@ export const SafeImage: React.FC<SafeImageProps> = ({
     heavy: 'bg-gradient-to-t from-[#08090B] via-[#08090B]/70 to-[#08090B]/30',
   }[overlayOpacity];
 
+  const hasPositionClass = /\b(absolute|fixed|sticky|relative)\b/.test(className);
+  const positionClass = hasPositionClass ? '' : 'relative';
+
   if (hasError || !src) {
     return (
       <div
-        className={`relative w-full h-full min-h-[160px] bg-gradient-to-br ${fallbackGradient} flex flex-col items-center justify-center p-6 text-center select-none overflow-hidden ${className}`}
+        className={`${positionClass} w-full h-full min-h-[160px] bg-gradient-to-br ${fallbackGradient} flex flex-col items-center justify-center p-6 text-center select-none overflow-hidden ${className}`}
       >
         <div className="absolute inset-0 tactical-dots opacity-20 pointer-events-none" />
         <div className="relative z-10 flex flex-col items-center">
@@ -51,7 +54,7 @@ export const SafeImage: React.FC<SafeImageProps> = ({
   }
 
   return (
-    <div className={`relative overflow-hidden ${className}`}>
+    <div className={`${positionClass} overflow-hidden ${className}`}>
       {/* Loading Skeleton */}
       {!isLoaded && (
         <div className="absolute inset-0 bg-gradient-to-r from-zinc-900 via-zinc-800 to-zinc-900 animate-pulse z-0" />

@@ -221,7 +221,7 @@ export const SectorsPage: React.FC<SectorsPageProps> = ({
                 className="h-full cursor-pointer"
                 onClick={() => setSelectedSector(ind)}
               >
-                <div className="relative rounded-3xl overflow-hidden border dark:border-[#292B31] border-[#DCDCD6] hover:border-[#D71920] transition-all duration-300 group cursor-pointer shadow-md min-h-[380px] h-full flex flex-col justify-end">
+                <div className="relative rounded-3xl overflow-hidden bg-[#08090B] border dark:border-[#292B31] border-[#DCDCD6] hover:border-[#D71920] transition-all duration-300 group cursor-pointer shadow-md min-h-[380px] h-full flex flex-col justify-end">
                   <SafeImage
                     src={ind.image}
                     alt={ind.name}

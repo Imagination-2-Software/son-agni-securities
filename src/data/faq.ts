@@ -46,7 +46,7 @@ export const FAQ_DATA: FAQItem[] = [
   {
     id: "faq-8",
     question: "How do I request compliance documentation?",
-    answer: "Email compliance@sonagnisecurity.com or request a dossier through our quote form to receive PSARA, EPF, ESIC, and wage compliance proofs.",
+    answer: "Email sonagnisspvt.ltd2025@gmail.com or request a dossier through our quote form to receive PSARA, EPF, ESIC, and wage compliance proofs.",
     category: "compliance"
   }
 ];

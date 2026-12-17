@@ -1,6 +1,7 @@
 import React from 'react';
-import { FileCheck2, Scale, AlertCircle, ArrowRight } from 'lucide-react';
+import { FileCheck2, Scale, AlertCircle, ArrowRight, Building2, Users } from 'lucide-react';
 import { COMPLIANCE_FRAMEWORK } from '../../data/compliance';
+import { COMPANY_INFO } from '../../data/company';
 
 interface ComplianceSectionProps {
   onRequestCompliance: () => void;
@@ -83,6 +84,120 @@ export const ComplianceSection: React.FC<ComplianceSectionProps> = ({
               </div>
             </div>
           ))}
+        </div>
+
+        {/* Corporate & Tax Registration Credentials (MCA & GST) */}
+        <div className="mt-8 grid grid-cols-1 lg:grid-cols-12 gap-5">
+          <div className="lg:col-span-8 p-5 sm:p-6 rounded-2xl dark:bg-[#111317] bg-[#FAF9F5] border dark:border-[#292B31] border-[#DCDCD6] shadow-sm">
+            <div className="flex items-center justify-between gap-3 mb-4 pb-3 border-b dark:border-[#292B31] border-[#DCDCD6]">
+              <div className="flex items-center gap-2.5">
+                <div className="w-8 h-8 rounded-lg bg-[#D71920]/10 flex items-center justify-center text-[#D71920]">
+                  <Building2 className="w-4 h-4" />
+                </div>
+                <div>
+                  <div className="text-[10px] font-mono uppercase tracking-widest text-[#D71920] font-bold">
+                    MCA & GST REGISTERED ENTITY
+                  </div>
+                  <h3 className="font-heading font-bold text-sm sm:text-base dark:text-white text-zinc-900">
+                    {COMPANY_INFO.name}
+                  </h3>
+                </div>
+              </div>
+              <span className="px-2.5 py-0.5 rounded text-[9px] font-mono uppercase tracking-wider font-bold bg-emerald-500/10 text-emerald-500 border border-emerald-500/30 shrink-0">
+                Active & Verified
+              </span>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 text-xs">
+              <div>
+                <div className="text-[10px] font-mono uppercase text-zinc-500 font-semibold">
+                  CIN (Ministry of Corporate Affairs)
+                </div>
+                <div className="font-mono font-bold dark:text-white text-zinc-900 mt-0.5 select-all">
+                  {COMPANY_INFO.legal.cin}
+                </div>
+              </div>
+              <div>
+                <div className="text-[10px] font-mono uppercase text-zinc-500 font-semibold">
+                  GSTIN (Regular • {COMPANY_INFO.legal.gstJurisdiction})
+                </div>
+                <div className="font-mono font-bold dark:text-white text-zinc-900 mt-0.5 select-all">
+                  {COMPANY_INFO.legal.gstin}
+                </div>
+              </div>
+              <div>
+                <div className="text-[10px] font-mono uppercase text-zinc-500 font-semibold">
+                  Date of Incorporation
+                </div>
+                <div className="font-mono font-bold dark:text-white text-zinc-900 mt-0.5">
+                  {COMPANY_INFO.legal.incorporationDate}
+                </div>
+              </div>
+              <div>
+                <div className="text-[10px] font-mono uppercase text-zinc-500 font-semibold">
+                  Permanent Account Number (PAN)
+                </div>
+                <div className="font-mono font-bold dark:text-white text-zinc-900 mt-0.5 select-all">
+                  {COMPANY_INFO.legal.pan}
+                </div>
+              </div>
+              <div>
+                <div className="text-[10px] font-mono uppercase text-zinc-500 font-semibold">
+                  TAN
+                </div>
+                <div className="font-mono font-bold dark:text-white text-zinc-900 mt-0.5 select-all">
+                  {COMPANY_INFO.legal.tan}
+                </div>
+              </div>
+              <div>
+                <div className="text-[10px] font-mono uppercase text-zinc-500 font-semibold">
+                  Registered Office
+                </div>
+                <div className="dark:text-zinc-300 text-zinc-700 font-medium mt-0.5 leading-snug">
+                  {COMPANY_INFO.headquarters.shortAddress}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="lg:col-span-4 p-5 sm:p-6 rounded-2xl dark:bg-[#111317] bg-[#FAF9F5] border dark:border-[#292B31] border-[#DCDCD6] shadow-sm flex flex-col justify-between">
+            <div>
+              <div className="flex items-center gap-2.5 mb-4 pb-3 border-b dark:border-[#292B31] border-[#DCDCD6]">
+                <div className="w-8 h-8 rounded-lg bg-[#D71920]/10 flex items-center justify-center text-[#D71920]">
+                  <Users className="w-4 h-4" />
+                </div>
+                <div>
+                  <div className="text-[10px] font-mono uppercase tracking-widest text-[#D71920] font-bold">
+                    KEY MANAGERIAL PERSONS
+                  </div>
+                  <h3 className="font-heading font-bold text-sm sm:text-base dark:text-white text-zinc-900">
+                    Board of Directors
+                  </h3>
+                </div>
+              </div>
+
+              <div className="space-y-3">
+                {COMPANY_INFO.legal.directors.map((director) => (
+                  <div
+                    key={director.name}
+                    className="p-3 rounded-xl dark:bg-[#08090B] bg-white border dark:border-[#292B31] border-[#DCDCD6] flex items-center justify-between"
+                  >
+                    <div>
+                      <div className="font-heading font-bold text-xs sm:text-sm dark:text-white text-zinc-900">
+                        {director.name}
+                      </div>
+                      <div className="text-[10px] font-mono text-zinc-500 uppercase mt-0.5">
+                        {director.designation} • {director.state}
+                      </div>
+                    </div>
+                    <span className="px-2 py-0.5 rounded text-[9px] font-mono uppercase font-bold bg-[#D71920]/10 text-[#D71920] border border-[#D71920]/20">
+                      Director
+                    </span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
         </div>
 
         {/* Notice */}
